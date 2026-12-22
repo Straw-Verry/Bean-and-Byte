@@ -188,13 +188,6 @@ footer p {
     line-height: 1.5;
 }
 
-@media (max-width: 768px) {
-    .split-layout,
-    .split-layout.reverse {
-        flex-direction: column;
-        text-align: center;
-    }
-
     .text-block {
         align-items: center;
     }
@@ -214,4 +207,3 @@ footer p {
     footer p {
         text-align: center;
     }
-}
